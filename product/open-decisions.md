@@ -24,3 +24,5 @@ Decisões aqui não devem ser inventadas durante implementação. O owner regist
 |---|---|---|---|
 | DA-001 | Usar Material Design e o sistema visual do Traccar Web como referência oficial; implementar o painel Next.js com Material UI, Emotion e `tss-react` | Frontend, white label e mobile | aprovada |
 | DA-002 | Usar Stripe Billing como provedor de assinaturas, faturas e pagamentos da DMA System | Planos, assinaturas, billing e financeiro | aprovada |
+| DA-003 | Usar identidade global, membership tenant-scoped, token de um tenant, refresh rotativo, MFA TOTP para Super Admin e roles fixas no MVP | Autenticação, tenancy e RBAC | aprovada |
+| DA-004 | Suspensão restringe acesso, preserva ingestão GPS; auditoria crítica é durável; RLS terá PoC antes de PRD | Tenancy, auditoria e segurança | aprovada |

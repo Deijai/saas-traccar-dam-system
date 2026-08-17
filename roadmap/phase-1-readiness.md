@@ -8,18 +8,18 @@ Preparar as specs 001 (autenticação), 002 (tenants), 003 (RBAC) e 021 (auditor
 
 | ID | Decisão recomendada | Motivo | Estado |
 |---|---|---|---|
-| P1-D01 | `User` global com `Membership` por tenant | Permite mesma pessoa operar mais de uma empresa sem duplicar identidade | proposta |
-| P1-D02 | Cada access token representa exatamente uma membership/tenant | Reduz risco cross-tenant e simplifica autorização | proposta |
-| P1-D03 | Access token de 15 min e refresh de 30 dias, rotativo por uso | Janela curta com experiência adequada; prazos configuráveis | proposta |
-| P1-D04 | Web usa cookies HttpOnly/Secure/SameSite; mobile usa secure storage | Evita token longo acessível ao JavaScript comum | proposta |
-| P1-D05 | MFA TOTP obrigatório para Super Admin no MVP; passkeys/WebAuthn posterior | Controle forte viável para a primeira versão | proposta |
-| P1-D06 | Roles fixas no MVP; roles customizadas depois do piloto | Reduz complexidade mantendo permissions granulares internamente | proposta |
-| P1-D07 | Roles iniciais: `TENANT_ADMIN`, `OPERATOR`, `FINANCE`, `INSTALLER`, `CUSTOMER_ADMIN`, `CUSTOMER_VIEWER` | Cobre as personas já documentadas | proposta |
-| P1-D08 | Suspensão bloqueia operadores/clientes e novas mutações; admin do tenant acessa somente billing/suporte; ingestão GPS continua | Permite recuperação financeira sem perder telemetria | proposta |
-| P1-D09 | Super Admin sempre usa rota/contexto global explícito e justificativa para leitura sensível | Evita bypass silencioso de tenant | proposta |
-| P1-D10 | Auditoria crítica é append-only e transacional/outbox; falha impede mutação crítica | Evita ação relevante sem trilha | proposta |
+| P1-D01 | `User` global com `Membership` por tenant | Permite mesma pessoa operar mais de uma empresa sem duplicar identidade | aprovada |
+| P1-D02 | Cada access token representa exatamente uma membership/tenant | Reduz risco cross-tenant e simplifica autorização | aprovada |
+| P1-D03 | Access token de 15 min e refresh de 30 dias, rotativo por uso | Janela curta com experiência adequada; prazos configuráveis | aprovada |
+| P1-D04 | Web usa cookies HttpOnly/Secure/SameSite; mobile usa secure storage | Evita token longo acessível ao JavaScript comum | aprovada |
+| P1-D05 | MFA TOTP obrigatório para Super Admin no MVP; passkeys/WebAuthn posterior | Controle forte viável para a primeira versão | aprovada |
+| P1-D06 | Roles fixas no MVP; roles customizadas depois do piloto | Reduz complexidade mantendo permissions granulares internamente | aprovada |
+| P1-D07 | Roles iniciais: `TENANT_ADMIN`, `OPERATOR`, `FINANCE`, `INSTALLER`, `CUSTOMER_ADMIN`, `CUSTOMER_VIEWER` | Cobre as personas já documentadas | aprovada |
+| P1-D08 | Suspensão bloqueia operadores/clientes e novas mutações; admin do tenant acessa somente billing/suporte; ingestão GPS continua | Permite recuperação financeira sem perder telemetria | aprovada |
+| P1-D09 | Super Admin sempre usa rota/contexto global explícito e justificativa para leitura sensível | Evita bypass silencioso de tenant | aprovada |
+| P1-D10 | Auditoria crítica é append-only e transacional/outbox; falha impede mutação crítica | Evita ação relevante sem trilha | aprovada |
 | P1-D11 | Retenção de AuditLog configurável; valor de PRD depende de Jurídico/LGPD | Não inventar prazo legal | proposta com bloqueio PRD |
-| P1-D12 | RLS será proof of concept antes de PRD; Etapa 1 exige filtros estruturais e testes cross-tenant | Compatibilizar defesa em profundidade com Prisma/pooling | proposta |
+| P1-D12 | RLS será proof of concept antes de PRD; Etapa 1 exige filtros estruturais e testes cross-tenant | Compatibilizar defesa em profundidade com Prisma/pooling | aprovada |
 
 ## Permission baseline
 
@@ -48,9 +48,8 @@ A tabela é baseline; a spec de cada domínio define permission e ownership exat
 
 ## Gates de saída
 
-- P1-D01 a P1-D10 e P1-D12 aprovadas ou substituídas por decisão explícita.
+- P1-D01 a P1-D10 e P1-D12 aprovadas em 2026-08-17.
 - P1-D11 pode permanecer aberta para DEV, mas bloqueia PRD.
 - Specs 001, 002, 003 e 021 atualizadas com decisões aprovadas.
 - Nenhuma contradição entre arquitetura, modelo, endpoints e testes.
 - Threat model de identidade/tenancy revisado.
-

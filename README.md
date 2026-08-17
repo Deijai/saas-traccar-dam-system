@@ -17,6 +17,7 @@ Status válidos: `draft`, `ready`, `in-progress`, `validated` e `released`. Toda
 - `product/`: visão, personas, modelo de negócio e vocabulário.
 - `architecture/`: arquitetura geral, Clean Architecture, API, frontend, mobile, tenancy, autenticação, Traccar, Stripe, white label, segurança e infraestrutura.
 - `database/`: modelo relacional e ERD.
+- `contracts/`: contratos executáveis OpenAPI e Prisma aprovados por etapa.
 - `flows/`: jornadas transversais críticas.
 - `specs/`: contratos funcionais implementáveis e verificáveis.
 - `skills/`: instruções reutilizáveis para agentes de IA.
