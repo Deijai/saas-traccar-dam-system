@@ -4,4 +4,4 @@ Thumbs.db
 *.bak
 .idea/
 .vscode/
-
+contracts/database/.generated/

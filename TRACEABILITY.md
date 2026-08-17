@@ -35,6 +35,7 @@ Esta matriz demonstra onde cada área solicitada é especificada. Ela não subst
 | Clean Architecture e troca de providers | `architecture/clean-architecture.md`, `architecture/decisions/*` | transversal |
 | MVP e ordem de entrega | `product/mvp.md`, `roadmap/implementation-plan.md` | todas |
 | Prontidão da Etapa 1 | `roadmap/phase-1-readiness.md` | 001, 002, 003, 021 |
+| Contratos executáveis da Etapa 1 | `contracts/openapi/phase-1.openapi.json`, `contracts/database/phase-1.schema.prisma` | 001, núcleo 002/003, 021 |
 
 ## Gates de rastreabilidade
 
