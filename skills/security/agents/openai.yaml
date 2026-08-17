@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security"
+  short_description: "Revisa segurança, comandos críticos e LGPD"
+  default_prompt: "Use $security para fazer a revisão de segurança de uma mudança."

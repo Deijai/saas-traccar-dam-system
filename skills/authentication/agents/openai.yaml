@@ -1,0 +1,4 @@
+interface:
+  display_name: "Authentication"
+  short_description: "Implementa autenticação e sessões seguras"
+  default_prompt: "Use $authentication para implementar ou revisar um fluxo de autenticação."

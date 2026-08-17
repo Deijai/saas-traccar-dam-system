@@ -1,0 +1,4 @@
+interface:
+  display_name: "Traccar Realtime"
+  short_description: "Implementa realtime seguro via Traccar WebSocket"
+  default_prompt: "Use $traccar-realtime para implementar rastreamento ao vivo seguro."

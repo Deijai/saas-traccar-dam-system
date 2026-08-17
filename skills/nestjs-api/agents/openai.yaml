@@ -1,0 +1,4 @@
+interface:
+  display_name: "NestJS API"
+  short_description: "Implementa APIs NestJS conforme specs do produto"
+  default_prompt: "Use $nestjs-api para implementar um endpoint NestJS conforme a spec."

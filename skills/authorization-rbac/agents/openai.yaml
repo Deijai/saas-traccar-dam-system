@@ -1,0 +1,4 @@
+interface:
+  display_name: "Authorization RBAC"
+  short_description: "Implementa RBAC e políticas de menor privilégio"
+  default_prompt: "Use $authorization-rbac para definir ou revisar permissões de uma funcionalidade."

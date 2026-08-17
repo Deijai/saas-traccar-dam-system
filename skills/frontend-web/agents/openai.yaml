@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Web"
+  short_description: "Constrói módulos Next.js orientados por specs"
+  default_prompt: "Use $frontend-web para implementar uma tela do painel DMA conforme a spec."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi-tenancy"
+  short_description: "Garante isolamento de dados entre tenants"
+  default_prompt: "Use $multi-tenancy para revisar o isolamento por tenant de uma mudança."

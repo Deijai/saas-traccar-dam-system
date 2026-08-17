@@ -1,0 +1,4 @@
+interface:
+  display_name: "Traccar Devices"
+  short_description: "Gere devices e provisionamento no Traccar"
+  default_prompt: "Use $traccar-devices para implementar o ciclo de vida de um rastreador."

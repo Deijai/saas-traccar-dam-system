@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prisma Database"
+  short_description: "Modela PostgreSQL e migrations Prisma seguras"
+  default_prompt: "Use $prisma-database para modelar e migrar dados conforme a spec."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docker Infrastructure"
+  short_description: "Opera ambientes Docker seguros e observáveis"
+  default_prompt: "Use $docker-infrastructure para criar ou revisar a infraestrutura Docker."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend Architecture"
+  short_description: "Projeta arquitetura modular e decisões do backend"
+  default_prompt: "Use $backend-architecture para projetar uma mudança arquitetural do SaaS DMA."

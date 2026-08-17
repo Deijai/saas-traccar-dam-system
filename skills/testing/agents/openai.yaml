@@ -1,0 +1,4 @@
+interface:
+  display_name: "Testing"
+  short_description: "Define testes rastreáveis e isolamento cross-tenant"
+  default_prompt: "Use $testing para criar a estratégia e os testes de uma spec."

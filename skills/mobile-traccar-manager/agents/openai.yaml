@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Traccar Manager"
+  short_description: "Adapta o Traccar Manager para a marca DMA"
+  default_prompt: "Use $mobile-traccar-manager para adaptar uma funcionalidade do app DMA."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "White Label"
+  short_description: "Aplica branding e domínios isolados por tenant"
+  default_prompt: "Use $white-label para implementar branding dinâmico de tenant."

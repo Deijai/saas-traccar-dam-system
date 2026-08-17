@@ -1,0 +1,4 @@
+interface:
+  display_name: "Traccar Integration"
+  short_description: "Orquestra integração REST e sync com Traccar"
+  default_prompt: "Use $traccar-integration para implementar uma sincronização com o Traccar."
