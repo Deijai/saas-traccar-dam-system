@@ -103,8 +103,8 @@ Gate: critérios do piloto em `product/mvp.md`, restore comprovado e go-live apr
 
 1. Versionar o diretório documental.
 2. Resolver decisões bloqueadoras da Etapa 1.
+   Usar `phase-1-readiness.md` como checklist de aprovação.
 3. Refinar specs 001, 002, 003 e 021 até `ready`.
 4. Definir schema Prisma e OpenAPI apenas dessas specs.
 5. Criar skeleton arquitetural e testes de dependência.
 6. Implementar a primeira entrega vertical.
-

@@ -34,6 +34,7 @@ Esta matriz demonstra onde cada área solicitada é especificada. Ela não subst
 | Skills para agentes | `skills/*/SKILL.md` | todas |
 | Clean Architecture e troca de providers | `architecture/clean-architecture.md`, `architecture/decisions/*` | transversal |
 | MVP e ordem de entrega | `product/mvp.md`, `roadmap/implementation-plan.md` | todas |
+| Prontidão da Etapa 1 | `roadmap/phase-1-readiness.md` | 001, 002, 003, 021 |
 
 ## Gates de rastreabilidade
 
